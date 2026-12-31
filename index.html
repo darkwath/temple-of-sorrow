@@ -109,9 +109,18 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
+		<script>
+(() => { const trae = window.fetch.bind(window);
+window.fetch = async (que, opciones) => {
+	const u = String(que && que.url || que); if (!/index\.pck($|\?)/.test(u)) return trae(que, opciones);
+	const R = await Promise.all([1, 2].map(i => trae(u.replace('index.pck', 'index.' + i + '.pck'), opciones))); const mal = R.find(r => !r.ok); if (mal) return mal;
+	const L = R.map(r => r.body.getReader()); let k = 0;
+	return new Response(new ReadableStream({ async pull(c) { while (k < 2) { const q = await L[k].read(); if (!q.done) { c.enqueue(q.value); return; } k++; } c.close(); }, cancel() { L.forEach(l => l.cancel()); } }), { status: 200, headers: { 'Content-Type': 'application/octet-stream' } });
+}; })();
+</script>
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":99183664,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":139199592,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 

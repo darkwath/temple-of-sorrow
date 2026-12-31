@@ -112,6 +112,12 @@ The data used in this project was obtained from mocap.cs.cmu.edu. The database w
 
 Dominio publico, CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
 
+=== Sonidos grabados, sin derechos ===
+
+Lobos: «Wolf howls» (Wikimedia Commons, dominio publico); «Dog Snarl Grunt Grumble», de qubodup, y «Monster snarls» (OpenGameArt, CC0 1.0).
+Sirenas: «Breves dies hominis», cantada por Magdalen Kadel (Wikimedia Commons, dominio publico).
+Huesos: percusion de VSCO 2 Community Edition (CC0 1.0).
+
 === Godot Engine (https://godotengine.org/license) ===
 
 Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
