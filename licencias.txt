@@ -117,6 +117,7 @@ Dominio publico, CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
 Lobos: «Wolf howls» (Wikimedia Commons, dominio publico); «Dog Snarl Grunt Grumble», de qubodup, y «Monster snarls» (OpenGameArt, CC0 1.0).
 Sirenas: «Breves dies hominis», cantada por Magdalen Kadel (Wikimedia Commons, dominio publico).
 Huesos: percusion de VSCO 2 Community Edition (CC0 1.0).
+Golpes, armas, voces y trastos (OpenGameArt, CC0 1.0): «100-cc0-metal-and-wood-sfx», «100-cc0-sfx», «100-cc0-sfx-2», «25-cc0-bang-firework-sfx», «30-cc0-sfx-loops», «40-cc0-water-splash-slime-sfx», «80-cc0-creture-sfx-2», «80-cc0-rpg-sfx», «80-cc0-creature-sfx», «75-cc0-breaking-falling-hit-sfx», de rubberduck; «150-combat-sound-effects», de untamedpixels; «4-metal-dingsrings», «cave-in», «20-sword-sound-effects-attacks-and-clashes», de StarNinjas; «50-rpg-sound-effects», de Kenney; «different-steps-on-wood-stone-leaves-gravel-and-mud», de TinyWorlds; «chain-winch-sounds», de bart; «female-hurt-grunts-groans», «female-scream-1», de Nocturnal_Vanguard; «male-gruntyelling-sounds», de HaelDB; «mechanical-sounds», de BMacZero; «stone-door», de bonebrah; «swishes-sound-pack», «zombies-sound-pack», «rpg-sound-pack», de artisticdude; «grunts-male-death-and-pain», de thebardofblasphemy; «ghost-breath», de qubodup; «undead-moans», de AntumDeluge; «monster-sound-pack-volume-1», «monster-sound-effects-pack», «monster-sound-effects-2», de Ogrebane; «cc0-deep-monster-roar», de trazzz123.
 
 === Godot Engine (https://godotengine.org/license) ===
 
